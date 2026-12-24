@@ -33,7 +33,7 @@ Thread: target skor dan rencana belajar.
 Turn: #alur | process | diagnosis berubah menjadi evaluasi | axis: target awal → langkah berikutnya
 Bookend: close mengingatkan target tes dan mengarahkan ke formulir.
 Spine:
-- H1: Bimbingan IELTS dan SAT untuk siswa Indonesia | beat: pain | section: #hero
+- H1: Bimbingan IELTS dan SAT | beat: pain | section: #hero
 - Dua tes, fokus yang berbeda | beat: old-way | section: #program | joins the previous by: which means
 - Dari diagnosis ke evaluasi | beat: turn | section: #alur | joins the previous by: then
 - Pertanyaan sebelum memulai | beat: outcome | section: #faq | joins the previous by: until
@@ -55,8 +55,8 @@ Never: janji skor, testimoni invented, slogan generik
 Five seconds: Bimbingan online IELTS dan SAT untuk siswa Indonesia dengan rencana dari diagnosis sampai evaluasi.
 
 ## Draft
-H1: Bimbingan IELTS dan SAT untuk siswa Indonesia
-Lead: IELTS menguji 4 kemampuan, SAT 2 bagian; diagnosis dan evaluasi dalam satu rencana.
+H1: Bimbingan IELTS dan SAT
+Lead: Untuk siswa Indonesia: IELTS 4 kemampuan, SAT 2 bagian, dengan diagnosis dan evaluasi.
 Button: Minta konsultasi
 H2: Dua tes, fokus yang berbeda
 IELTS menguji bahasa Inggris; SAT menguji kesiapan akademik.

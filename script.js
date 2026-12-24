@@ -1,3 +1,5 @@
+document.documentElement.classList.add('js');
+
 const toggle = document.querySelector('.nav-toggle');
 const menu = document.querySelector('#nav-menu');
 const form = document.querySelector('.contact-form');
@@ -71,3 +73,19 @@ document.querySelectorAll('[data-choice-set]').forEach((link) => {
     status.textContent = `${value} dipilih untuk konsultasi.`;
   });
 });
+
+const revealHeadings = document.querySelectorAll('[data-reveal="heading"]');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (reducedMotion || !('IntersectionObserver' in window)) {
+  revealHeadings.forEach((heading) => heading.classList.add('is-visible'));
+} else {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.2 });
+  revealHeadings.forEach((heading) => observer.observe(heading));
+}
