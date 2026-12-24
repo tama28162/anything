@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="id" data-type="service">
+<html lang="id" data-type="service" data-radius="soft" data-buttons="solid">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ujianly: Bimbingan IELTS dan SAT untuk siswa Indonesia</title>
-  <meta name="description" content="Bimbingan online persiapan IELTS dan SAT dengan diagnosis, latihan terarah, dan jadwal belajar mingguan untuk siswa Indonesia.">
+  <meta name="description" content="Bimbingan online IELTS dan SAT untuk siswa Indonesia dengan diagnosis target, latihan terarah, dan evaluasi.">
   <meta name="site-kind" content="other">
   <meta name="page-type" content="service">
   <meta property="og:type" content="website">
@@ -35,25 +35,25 @@
   </header>
 
   <main id="top">
-    <section class="hero" id="hero" aria-labelledby="hero-title">
+    <section class="hero" id="hero" aria-labelledby="hero-title" data-enter>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">Rencanakan skor, bukan tebakan.</h1>
-          <p class="lead" data-assumed>Bimbingan IELTS dan SAT untuk siswa Indonesia: 4 kemampuan, 2 bagian, satu rencana.</p>
+          <h1 id="hero-title">Bimbingan IELTS dan SAT untuk siswa Indonesia</h1>
+          <p class="lead" data-assumed>IELTS menguji 4 kemampuan, SAT 2 bagian; diagnosis dan evaluasi dalam satu rencana.</p>
           <div class="button-row">
             <a class="btn btn-primary" href="#konsultasi">Minta konsultasi</a>
             <a class="btn btn-secondary" href="#program">Lihat program</a>
           </div>
         </div>
         <div class="hero-visual">
-          <div class="plan-card">
+          <div class="plan-card" data-assumed>
             <div class="plan-head">
-              <span>Contoh rencana</span>
+              <span>Contoh rencana IELTS</span>
             </div>
             <ul class="plan-list">
               <li>
                 <span class="check" aria-hidden="true">✓</span>
-                <span><strong>IELTS Writing</strong></span>
+                <span><strong>IELTS Listening</strong></span>
               </li>
               <li>
                 <span class="check" aria-hidden="true">✓</span>
@@ -61,11 +61,15 @@
               </li>
               <li>
                 <span class="check" aria-hidden="true">✓</span>
+                <span><strong>IELTS Writing</strong></span>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true">✓</span>
                 <span><strong>IELTS Speaking</strong></span>
               </li>
             </ul>
             <div class="plan-foot">
-              <span>Target</span>
+              <span>Target contoh</span>
               <strong>Band 7.0</strong>
             </div>
           </div>
@@ -73,11 +77,11 @@
       </div>
     </section>
 
-    <section class="section" id="program" aria-labelledby="program-title">
+    <section class="section" id="program" aria-labelledby="program-title" data-own="perbandingan-program">
       <div class="container">
         <div class="section-head">
           <h2 id="program-title">Dua tes, fokus yang berbeda</h2>
-          <p>IELTS mengukur kemampuan berbahasa Inggris. SAT mengukur kesiapan akademik untuk kuliah.</p>
+          <p>IELTS menguji kemampuan berbahasa Inggris. SAT menguji kesiapan akademik untuk kuliah.</p>
         </div>
         <div class="comparison">
           <article class="compare-card">
@@ -89,6 +93,7 @@
               <li>Speaking</li>
             </ul>
             <p>Latihan difokuskan pada pemahaman, penulisan, dan komunikasi akademik.</p>
+            <a class="text-link" href="#konsultasi" data-choice-set="test:IELTS">Pilih program IELTS</a>
           </article>
           <article class="compare-card">
             <h3>SAT: dua bagian kesiapan akademik</h3>
@@ -97,12 +102,13 @@
               <li>Reading and Writing</li>
             </ul>
             <p>Latihan difokuskan pada logika, analisis teks, dan pemecahan masalah.</p>
+            <a class="text-link" href="#konsultasi" data-choice-set="test:SAT">Pilih program SAT</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="alur" aria-labelledby="alur-title">
+    <section class="section section-alt" id="alur" aria-labelledby="alur-title" data-signature data-own="alur-diagnosis-evaluasi">
       <div class="container">
         <div class="section-head">
           <h2 id="alur-title">Dari diagnosis ke evaluasi</h2>
@@ -140,14 +146,18 @@
           <h2 id="faq-title">Pertanyaan sebelum memulai</h2>
         </div>
         <div class="faq-list">
-          <div class="faq-item">
-            <h3>Apakah saya harus memilih IELTS atau SAT?</h3>
+          <details class="faq-item">
+            <summary>Apakah saya harus memilih IELTS atau SAT?</summary>
             <p>Kami bantu menentukan dari target studi, waktu belajar, dan kemampuanmu saat ini.</p>
-          </div>
-          <div class="faq-item">
-            <h3>Bisakah saya mulai tanpa skor resmi?</h3>
+          </details>
+          <details class="faq-item">
+            <summary>Bisakah saya mulai tanpa skor resmi?</summary>
             <p>Bisa. Konsultasi pertama memakai perkiraan kemampuanmu sebagai titik awal.</p>
-          </div>
+          </details>
+          <details class="faq-item">
+            <summary>Apakah target skor dijamin?</summary>
+            <p data-assumed>Tidak. Kami membantu menyusun target dan rencana, bukan menjamin hasil ujian.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -155,8 +165,8 @@
     <section class="section section-alt" id="konsultasi" aria-labelledby="konsultasi-title">
       <div class="container contact-grid">
         <div>
-          <h2 id="konsultasi-title">Targetmu layak punya rencana</h2>
-          <p class="section-lead">Isi data berikut untuk meminta konsultasi tentang program IELTS atau SAT.</p>
+          <h2 id="konsultasi-title">Ceritakan target tesmu</h2>
+          <p class="section-lead">Isi data berikut; email akan terbuka untuk mengirim permintaan konsultasi.</p>
         </div>
         <form class="contact-form" action="mailto:hello@ujianly.example" method="post" enctype="text/plain" novalidate>
           <div class="field">
@@ -169,7 +179,7 @@
           </div>
           <div class="field field-full">
             <label for="test">Tes yang diminati</label>
-            <select id="test" name="test">
+            <select id="test" name="test" data-choice="test">
               <option value="IELTS">IELTS</option>
               <option value="SAT">SAT</option>
               <option value="Belum tahu">Belum tahu</option>

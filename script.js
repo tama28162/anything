@@ -1,10 +1,14 @@
 const toggle = document.querySelector('.nav-toggle');
 const menu = document.querySelector('#nav-menu');
+const form = document.querySelector('.contact-form');
+const status = form.querySelector('[data-form-status]');
 
-function closeMenu() {
+function closeMenu({ returnFocus = false } = {}) {
+  const wasOpen = toggle.getAttribute('aria-expanded') === 'true';
   toggle.setAttribute('aria-expanded', 'false');
   toggle.textContent = 'Menu';
   menu.classList.remove('is-open');
+  if (returnFocus && wasOpen) toggle.focus();
 }
 
 toggle.addEventListener('click', () => {
@@ -14,14 +18,11 @@ toggle.addEventListener('click', () => {
   menu.classList.toggle('is-open', !open);
 });
 
-menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => closeMenu()));
 
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') closeMenu();
+  if (event.key === 'Escape') closeMenu({ returnFocus: true });
 });
-
-const form = document.querySelector('.contact-form');
-const status = form.querySelector('[data-form-status]');
 
 function setError(field, message) {
   const errorId = `${field.id}-error`;
@@ -54,9 +55,19 @@ form.addEventListener('submit', (event) => {
   const invalid = form.querySelectorAll('[aria-invalid="true"]');
   if (invalid.length) {
     event.preventDefault();
-    status.textContent = `Periksa ${invalid.length} field.`;
+    status.textContent = `Periksa ${invalid.length} kolom.`;
     invalid[0].focus();
   } else {
     status.textContent = '';
   }
+});
+
+document.querySelectorAll('[data-choice-set]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const [name, value] = link.dataset.choiceSet.split(':');
+    const field = form.elements.namedItem(name);
+    if (!field || field.tagName !== 'SELECT') return;
+    field.value = value;
+    status.textContent = `${value} dipilih untuk konsultasi.`;
+  });
 });
